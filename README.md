@@ -1,31 +1,25 @@
-# Jiaming Feng — Personal Homepage
+# Jiaming Feng
 
-Source for my personal academic homepage, served via **GitHub Pages** at
-**<https://jarm1ng.github.io>**.
+[Personal academic homepage](https://jarm1ng.github.io/) for my work in medical image analysis, surgical computer vision and mixed reality at the University of Leeds.
 
-I am a researcher in medical image analysis and surgical computer vision at the
-University of Leeds (AI in Medicine & Surgery Group, under Dr Sharib Ali),
-working on geometry-aware 3D–2D registration, anatomical landmark segmentation,
-and augmented-reality guidance for image-guided liver intervention.
+The site is served directly from the root of `main` by GitHub Pages. All fonts and graphics are hosted here. There is no build step.
 
-## Contents
+## Files
 
-| File | Purpose |
+| Path | Contents |
 | --- | --- |
-| `index.html` | The entire site — a single self-contained file (HTML, CSS and JS inline). |
-| `og-image.png` | Social-share preview card. |
-| `Jiaming_Feng_CV.pdf` | Downloadable CV. |
+| `index.html` | Profile, research interests, publications, experience, honours, skills, contact links and structured metadata |
+| `style.css` | Responsive layout, light and dark themes, reduced motion and print styles |
+| `site.js` | Navigation, theme preference, BibTeX viewer and clipboard actions |
+| `surface.js` | Interactive parametric surface drawn on a canvas |
+| `assets/` | Research illustrations, monogram, static surface, BibTeX files and self-hosted fonts |
+| `Jiaming_Feng_CV.pdf` | Curriculum vitae |
+| `og-image.png` | Social preview, 1200 × 630 |
 
-## Notes
+## Local preview
 
-The page is a dependency-free static site (only Google Fonts is loaded
-externally). It features light/dark themes with system-preference detection,
-a scroll-driven research timeline, full keyboard accessibility, reduced-motion
-support, responsive layout from mobile to desktop, and JSON-LD structured data.
+Run `python3 -m http.server 8000 --bind 127.0.0.1` in this directory and open [localhost](http://127.0.0.1:8000/).
 
-To preview locally:
+Drag the surface or focus it and use the arrow keys to rotate it. Home restores the original view. With JavaScript disabled, the surface is static and citation links download the BibTeX files directly.
 
-```bash
-python3 -m http.server 8000
-# then open http://localhost:8000
-```
+[Inter](https://rsms.me/inter/) and [Newsreader](https://github.com/productiontype/Newsreader) are distributed under the SIL Open Font License. The license files are in `assets/fonts/`.

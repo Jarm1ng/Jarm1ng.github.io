@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none" stroke="#265de5" stroke-width="1.3" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="cube" x1="10%" x2="90%" y1="25%" y2="75%">
+      <stop stop-color="#b7d9ff" stop-opacity=".4"/><stop offset="1" stop-color="#3273ff" stop-opacity=".55"/>
+    </linearGradient>
+  </defs>
+  <path d="m3 46 36-20 37 20-36 21z" fill="url(#cube)"/>
+  <path d="m16 27 24-14 24 14v27L40 68 16 54Z" stroke-width="1" stroke-dasharray="3 2.7"/>
+  <path d="m16 27 24 14 24-14M40 41v27M16 54l24-14 24 14" stroke-width=".9" stroke-dasharray="3 2.7"/>
+  <path d="m22 20 18-10 18 10v21L40 52 22 41z" fill="url(#cube)"/>
+  <path d="m22 20 18 11 18-11-18-10z" fill="#e5f3ff" fill-opacity=".6"/>
+  <path d="M40 31v21l18-11V20Z" fill="#427dff" fill-opacity=".35"/>
+  <path d="M40 10v21M22 41l18-10 18 10" stroke-width=".85" stroke-dasharray="2 2"/>
+  <path d="M5 31V13h13m44 0h13v18M5 54v15h13m44 0h13V54"/>
+</svg>
